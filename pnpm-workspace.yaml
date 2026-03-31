@@ -1,0 +1,12 @@
+allowBuilds:
+  '@railgun-community/wallet': false
+  blake-hash: false
+  bufferutil: false
+  es5-ext: false
+  keccak: false
+  msw: false
+  secp256k1: false
+  utf-8-validate: false
+  web3: false
+  web3-bzz: false
+  web3-shh: false
